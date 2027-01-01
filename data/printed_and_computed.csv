@@ -1,0 +1,82 @@
+place in the paper,quantity,printed,computed,agrees
+(7.4),dimension of C,0.70379035220889,0.703790352208896,yes
+(7.5),"exponent, measure of full dimension",0.982972674195,0.982972674195374,yes
+(7.5),"entropy, measure of full dimension",0.691806684583,0.691806684583684,yes
+(7.5),"dimension, measure of full dimension",0.703790352208,0.703790352208897,yes
+(7.5),"exponent, maximal entropy",0.986863405695,0.98686340569524,yes
+(7.5),"entropy, maximal entropy",0.693147180559,0.693147180559944,yes
+(7.5),"dimension, maximal entropy",0.702373982619,0.70237398261984,yes
+(7.5),"exponent, equilibrium state of phi^u",0.981474807843,0.981474807843305,yes
+(7.5),"entropy, equilibrium state of phi^u",0.690532582224,0.690532582224563,yes
+(7.5),"dimension, equilibrium state of phi^u",0.703566282808,0.703566282808563,yes
+Section 7.3,P(phi^u),-0.29094222561874,-0.290942225618743,yes
+Section 7.3,exp P(phi^u),0.747558866521,0.747558866521451,yes
+Table 3,"p, tau = -8",8.87871147,8.87871146527127,yes
+Table 3,"a, tau = -8",1.06711494,1.06711493628563,yes
+Table 3,"h, tau = -8",0.34179197,0.341791974986229,yes
+Table 3,"D, tau = -8",0.32029537,0.320295371533196,yes
+Table 3,"p, tau = -4",4.70096827,4.70096826797378,yes
+Table 3,"a, tau = -4",1.02071209,1.02071209349961,yes
+Table 3,"h, tau = -4",0.61811989,0.618119893975349,yes
+Table 3,"D, tau = -4",0.60557712,0.605577123962612,yes
+Table 3,"p, tau = -2",2.68018924,2.68018923961929,yes
+Table 3,"a, tau = -2",1.00101954,1.00101953812938,yes
+Table 3,"h, tau = -2",0.67815016,0.678150163360525,yes
+Table 3,"D, tau = -2",0.67745947,0.677459467602193,yes
+Table 3,"p, tau = -1",1.68313729,1.6831372850846,yes
+Table 3,"a, tau = -1",0.99331048,0.993310483145273,yes
+Table 3,"h, tau = -1",0.68982680,0.689826801939329,yes
+Table 3,"D, tau = -1",0.69447249,0.694472487348591,yes
+Table 3,"p, tau = 0",0.69314718,0.693147180559944,yes
+Table 3,"a, tau = 0",0.98686341,0.98686340569524,yes
+Table 3,"h, tau = 0",0.69314718,0.693147180559944,yes
+Table 3,"D, tau = 0",0.70237398,0.70237398261984,yes
+Table 3,"p, tau = 1",-0.29094223,-0.290942225618743,yes
+Table 3,"a, tau = 1",0.98147481,0.981474807843305,yes
+Table 3,"h, tau = 1",0.69053258,0.690532582224563,yes
+Table 3,"D, tau = 1",0.70356628,0.703566282808563,yes
+Table 3,"p, tau = 2",-1.27008964,-1.27008964372754,yes
+Table 3,"a, tau = 2",0.97694883,0.976948827194644,yes
+Table 3,"h, tau = 2",0.68380801,0.683808010661744,yes
+Table 3,"D, tau = 2",0.69994251,0.699942506328947,yes
+Table 3,"p, tau = 4",-3.21651038,-3.21651037872721,yes
+Table 3,"a, tau = 4",0.96984436,0.969844357683356,yes
+Table 3,"h, tau = 4",0.66286705,0.662867052006218,yes
+Table 3,"D, tau = 4",0.68347776,0.68347776295734,yes
+Table 3,"p, tau = 8",-7.07556738,-7.07556738037104,yes
+Table 3,"a, tau = 8",0.96049370,0.960493702510427,yes
+Table 3,"h, tau = 8",0.60838224,0.608382239712372,yes
+Table 3,"D, tau = 8",0.63340576,0.63340575593807,yes
+Table 3,"p, tau = 16",-14.71479988,-14.7147998830484,yes
+Table 3,"a, tau = 16",0.95052115,0.950521149670571,yes
+Table 3,"h, tau = 16",0.49353851,0.493538511680738,yes
+Table 3,"D, tau = 16",0.51922938,0.519229384692584,yes
+Table 4,smallest exponent chi_-,0.93604139636389,0.936041396363899,yes
+Table 2,t_0 of Newton's iteration,0.630929753571,0.630929753571457,yes
+Table 2,p(t_0),7.16e-2,0.0716338118175606,yes
+Table 2,t_1 of Newton's iteration,0.703776223173,0.703776223172596,yes
+Table 2,p(t_1),1.39e-5,1.38884571141489e-5,yes
+Table 2,t_2 of Newton's iteration,0.703790352208,0.70379035220837,yes
+Proposition 7.2,(W1 - W2)(5/12),0.010862,0.0108628124100996,yes
+Proposition 7.2,(W1 - W2)(2/3),-0.067895,-0.0678959576822776,yes
+Section 7.3,"largest difference of the distribution functions, full dimension",at most 0.018,0.0172757427352572,yes
+Section 7.3,"largest difference of the distribution functions, phi^u",at most 0.024,0.0239151228606452,yes
+Figure 4,"dimension of the Bernoulli measure (0.7, 0.3)",0.5560,0.556032649876389,yes
+Figure 4,alpha_-,0.3246,0.324659525127962,yes
+Figure 4,alpha_+,1.0959,1.09590327428938,yes
+Section 7.3,0.7037903522088950222433196 < t_u < 0.7037903522088950222433197,proved,proved,yes
+Section 7.3,"p(0.7037903522), interval arithmetic",8.7435e-12,8.74356380154345e-12,yes
+Section 7.3,"p(0.7037903523), interval arithmetic",-8.9553e-11,-8.95537036179728e-11,yes
+Table 4,"P(phi^u), interval arithmetic",-0.29094222561874260839,-0.290942225618743,yes
+Section 6.4,P_g^+(1),0.400,0.400301542773405,yes
+Section 6.4,P_g^+(-2),0.271,0.270802561715688,yes
+Section 6.4,e_g(mu^+),0.2195,0.219461706071896,yes
+Section 6.4,e_g(mu^-),-0.1819,-0.181929938620649,yes
+Section 6.4,e_F(mu^+),0.4014,0.401391644692545,yes
+Section 6.7,Sigma_1,0.4,0.400000003543171,yes
+Figure 8,"Sigma_n times the relative variance, n = 1",2.003,2.00261880857754,yes
+Figure 8,"Sigma_n times the relative variance, n = 2",2.003,2.00261880857706,yes
+Figure 8,"Sigma_n times the relative variance, n = 16",1.78,1.78095390615732,yes
+Section 6.7,asymptotic variance / mean^2,4.35,4.35403945166791,yes
+Section 6.7,2 / (e^x - 1),4.05,4.04938440663506,yes
+Section 6.7,2 / x,4.98,4.98266475260577,yes
