@@ -1,8 +1,21 @@
 # Multifractal analysis and fluctuation theorems
 
-Programs, data and figures for the paper
+The paper with its programs, data, tables and figures
 
-> Abdoulaye Thiam, **Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms**, preprint, 2026. Part VI of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. A first version is [arXiv:2604.18931](https://arxiv.org/abs/2604.18931).
+> Abdoulaye Thiam, **Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms**, preprint, January 2027. Part VI of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems.
+>
+> **[Open the paper (PDF, 119 pages)](paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf)**
+
+| | |
+|:---|:---|
+| **Comments** | 119 pages, 13 figures, 4 tables. Part VI of a six-part series. This version of January 2027 is newer than the versions on arXiv |
+| **Key words and phrases** | SRB measures, multifractal analysis, Livšic theorem, fluctuation theorems, Axiom A diffeomorphisms, dimension spectrum |
+| **Subjects** | Dynamical Systems (math.DS); Mathematical Physics (math-ph); Probability (math.PR) |
+| **MSC classes** | 37D35, 37D20, 37C40, 37C45, 37A25 |
+| **Cite as** | [arXiv:2604.18931](https://arxiv.org/abs/2604.18931) [math.DS] |
+| **DOI** | [10.48550/arXiv.2604.18931](https://doi.org/10.48550/arXiv.2604.18931) |
+| **ResearchGate** | [researchgate.net/publication/404203449](https://www.researchgate.net/publication/404203449) |
+| **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
@@ -11,9 +24,6 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 ## Abstract of the paper
 
 This last Part of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems treats the cohomological equation, the dimension theory along the unstable direction, the conditional measures of the Sinai-Ruelle-Bowen measure, and the fluctuations of the contraction of volume. The theorem of Livšic is proved with an explicit Hölder constant, and also in a finite form: a Hölder function whose sums over the periodic orbits of bounded period are small is close to a coboundary, with a closed formula for the error. Bowen's theorem on the Anosov diffeomorphisms which preserve a smooth measure follows. For basic sets with one-dimensional unstable direction the unstable slices of a Markov partition are regular sets, whose dimension is the root of Bowen's equation. The conditional measures of an equilibrium state on these slices have dimension equal to its entropy divided by its unstable Lyapunov exponent, and this ratio is one exactly when Pesin's entropy formula holds. The dimensions of the level sets of Birkhoff averages, of Lyapunov exponents and of pointwise dimensions are Legendre transforms of pressure functions, also at the ends of the spectra. In every unstable dimension the conditional measures of the Sinai-Ruelle-Bowen measure of an attractor are absolutely continuous, and we determine their densities, with bounds which depend only on the data of hyperbolicity. The proof uses leaf measures and estimates in charts, without the differentiability of the unstable manifolds and without any regularity of the stable holonomy. For transitive Anosov diffeomorphisms we prove the fluctuation theorem of Gallavotti and Cohen and an inequality of the same form for every finite time. If the attractor is not the whole manifold, a time reversal relates the volume near the attractor to the volume near its mirror image. A horseshoe with nonlinear expansion illustrates the results; the root of its Bowen equation is enclosed to 25 decimal places in interval arithmetic. The constants are closed formulas in the data of the basic set and of a Markov partition. They are uniform, but far from sharp.
-
-**Key words:** SRB measures, multifractal analysis, Livšic theorem, fluctuation theorems, Axiom A diffeomorphisms, dimension spectrum.  
-**MSC 2020:** 37D35, 37D20, 37C40, 37C45, 37A25.
 
 ## What is computed here
 
@@ -108,6 +118,10 @@ The fluctuations of the contraction of volume for δ = 0.8 (Sections 6.4 and 6.7
 
 | File | Contents |
 |---|---|
+| [`paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf`](paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | The paper, version of January 2027, 119 pages |
+| [`paper/figures/`](paper/figures/) | The 13 figures and the 4 tables of the paper as pictures |
+| [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
+| [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
 | `horseshoe.py` | Collocation method, equilibrium measures, sub-action, interval arithmetic, periodic points, closed formulas for linear horseshoes |
 | `fluctuation.py` | Operators in the Fourier basis, relative variance, simulated orbits of g and of its inverse |
 | `make_data.py` | Writes the tables of `data/` |
@@ -144,14 +158,14 @@ python check_tables.py        # compares with the tables of the paper
 
 ## The six Parts
 
-| Part | Title | Programs and data |
-|---|---|---|
-| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
-| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
-| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
-| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
-| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
-| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | this repository |
+| Part | Title | Paper | Programs and data |
+|---|---|---|---|
+| I | Equivalent Characterizations, Limit Theorems, and Sharp Stability Estimates for Gibbs Measures on Subshifts of Finite Type with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants/blob/main/paper/Thiam_2027_Part_I_Gibbs_Measures_on_Subshifts_of_Finite_Type.pdf) | [Gibbs-Measures-Explicit-Constants](https://github.com/Abdoulaye2210/Gibbs-Measures-Explicit-Constants) |
+| II | The Convex-Analytic Structure of Topological Pressure, Variational Principles, Equilibrium States, and Phase Transitions in the Thermodynamic Formalism of Dynamical Systems | [PDF](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions/blob/main/paper/Thiam_2027_Part_II_Topological_Pressure_Equilibrium_States_and_Phase_Transitions.pdf) | [Topological-Pressure-and-Phase-Transitions](https://github.com/Abdoulaye2210/Topological-Pressure-and-Phase-Transitions) |
+| III | From Uniform Hyperbolicity to Symbolic Dynamics through Shadowing, Markov Partitions, and the Coding of Axiom A Diffeomorphisms with Explicit Constants | [PDF](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions/blob/main/paper/Thiam_2027_Part_III_Shadowing_Markov_Partitions_and_Coding_of_Axiom_A_Diffeomorphisms.pdf) | [Shadowing-and-Markov-Partitions](https://github.com/Abdoulaye2210/Shadowing-and-Markov-Partitions) |
+| IV | Transfer Operators with Spectral Gap, SRB Measures, the Pesin Formula, Volume Lemmas, and Sharp Stability Estimates for Axiom A Diffeomorphisms | [PDF](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators/blob/main/paper/Thiam_2027_Part_IV_Transfer_Operators_and_SRB_Measures_for_Axiom_A_Diffeomorphisms.pdf) | [SRB-Measures-and-Transfer-Operators](https://github.com/Abdoulaye2210/SRB-Measures-and-Transfer-Operators) |
+| V | Statistical Limit Theorems for Axiom A Diffeomorphisms, from Exponential Mixing to the Central Limit Theorem, Large Deviations, and Concentration Inequalities | [PDF](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms/blob/main/paper/Thiam_2027_Part_V_Statistical_Limit_Theorems_for_Axiom_A_Diffeomorphisms.pdf) | [Limit-Theorems-for-Axiom-A-Diffeomorphisms](https://github.com/Abdoulaye2210/Limit-Theorems-for-Axiom-A-Diffeomorphisms) |
+| VI | Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms | [PDF](paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | this repository |
 
 ## Citation
 
@@ -160,10 +174,11 @@ python check_tables.py        # compares with the tables of the paper
   author = {Abdoulaye Thiam},
   title  = {Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms},
   year   = {2026},
-  note   = {Part VI of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint},
+  note   = {Part VI of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  doi    = {10.48550/arXiv.2604.18931},
   eprint = {2604.18931},
   archivePrefix = {arXiv}
 }
 ```
 
-© 2026 Abdoulaye Thiam. The programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
+© 2026 Abdoulaye Thiam. The paper, the programs, the data, the tables and the figures of this repository are under the [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0), see the file `LICENSE`. Everybody may use, change and share them, on the condition that the author is named.
