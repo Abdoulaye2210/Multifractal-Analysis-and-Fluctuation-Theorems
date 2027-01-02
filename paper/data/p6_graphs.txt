@@ -1,0 +1,52 @@
+ok   T(0) = log 2/log 3, T(1) = 0 and -T'(1) = d^u   0.6309, d^u = 0.5560, a_* = 0.7103, ends 0.3247, 1.0959
+ok   the spectrum is at most min(alpha, t_u), with equality at d^u and at a_*
+ok   fig:dimension_spectrum: T   45 points
+ok   fig:dimension_spectrum: D   123 points
+ok   P^+(0) = P^+(-1) = 0   4e-10, -3e-10; truncation at 24 and 36: 1e-09
+ok   e(mu^+) = (P^+)'(0) and e(mu^-) = (P^+)'(-1); average along an orbit   0.2195, -0.1819; 0.219
+ok   P^+ is convex; averages and rates at the ends   (-0.459, 0.702), (0.692, 0.358)
+ok   fig:forward_backward: Pplus   95 points
+ok   fig:forward_backward: Pminus   95 points
+ok   fig:forward_backward: PF   85 points
+ok   fig:forward_backward: Iplus   97 points
+ok   fig:forward_backward: Iminus   97 points
+ok   I^-(a) = I^+(a) + a computed from P^-
+ok   mean and asymptotic variance of eps for F   0.4014, 0.7015; variance divided by the square of the mean 4.3540, 2/e = 4.9827, 2/(exp(e) - 1) = 4.0494
+ok   mu^+ has total mass 1
+ok   the integral of |det Df^n| for the Lebesgue measure is 1   2e-15
+ok   n = 8: the density is positive, the integrand is small at the end of the interval   smallest quotient 5e-02, integrand 1e-05; corrections 0.0114, 0.0291, -0.0234
+ok   n = 16: the density is positive, the integrand is small at the end of the interval   smallest quotient 2e-03, integrand 2e-07; corrections 0.0105, 0.0202, -0.0702
+ok   n = 32: the density is positive, the integrand is small at the end of the interval   smallest quotient 2e-06, integrand 2e-12; corrections 0.0082, 0.0135, -0.0956
+ok   fig:finite_fluctuation: n8   97 points
+ok   fig:finite_fluctuation: n16   97 points
+ok   fig:finite_fluctuation: n32   97 points
+ok   fig:finite_fluctuation: limit   53 points
+ok   the limit vanishes at a = 0   largest value 0.1209, a up to 0.800
+ok   Sigma_1 = 1 - (1 - delta^2)^(1/2)   0.4000
+ok   the lower bound 2/(exp(Sigma_n) - 1)   n = 1: 5.007 and 4.066; n = 16: Sigma = 6.419, 0.2775 and 3.3e-03
+ok   product of Sigma_n and the relative variance   2.003, 2.003, 1.919, 1.880, 1.854, 1.836, 1.824, 1.814, 1.807, 1.801, 1.796, 1.792, 1.789, 1.786, 1.783, 1.781
+ok   fig:uncertainty: Sigma_n times the relative variance   16 points
+ok   p(t_u) = 0
+ok   the measures have total mass 1, and mu_0 gives the mass 2^(-n) to each cylinder
+ok   the intervals are in their order
+ok   fig:horseshoe_measures: stair   256 points
+ok   fig:horseshoe_measures: full   256 points
+ok   fig:horseshoe_measures: srb   256 points
+ok   largest differences of the distribution functions, level 7 and level 11: at most 0.018 and 0.024   0.01713, 0.02370; 0.01727, 0.02390
+ok   beta = 0.93604139..., (W_1 - W_2)(5/12) = 0.010862..., (W_1 - W_2)(2/3) = -0.067895...
+ok   the relation (7.7)
+ok   fig:subaction: W1   41 points
+ok   fig:subaction: W2   41 points
+ok   fig:subaction: Vleft   18 points
+ok   fig:subaction: Vright   15 points
+ok   fig:subaction: log11   13 points
+ok   fig:subaction: low11   13 points
+ok   fig:subaction: log12   13 points
+ok   fig:subaction: low12   13 points
+ok   fig:subaction: log21   13 points
+ok   fig:subaction: low21   13 points
+ok   fig:subaction: log22   13 points
+ok   fig:subaction: low22   13 points
+ok   equality on the intervals where the branch changes, strict inequality on the others   smallest differences 0.0109, 0.0679
+ok   7 constants typed into the drawings
+all checks passed (6 figures, 1984 points)

@@ -1,0 +1,29 @@
+--- 1. Proposition 7.2
+ok   x_1^2 - 92 x_1 + 28 = 0, x_1 = g_1(x_2), 0 < x_1 < 5/12 < 2/3 < x_2 < 1
+ok   chi_- = 0.93604139636389843924...   0.9360413963638984392431713
+ok   (W_1 - W_2)(5/12) = 0.010862... > 0 and (W_1 - W_2)(2/3) = -0.067895... < 0 (interval arithmetic)   ('0.01086281241', '-0.06789595768')
+ok   on [0.000, 0.417] equality holds for the other branch only   0.01086
+ok   on [0.667, 1.000] equality holds for the other branch only   0.06790
+ok   log T'(x) >= beta + V(Tx) - V(x) on a grid
+--- 2. the proved digits
+ok   length of the enclosures of a: < 2 10^{-16} for tau = -8, < 2 10^{-22} for the other values
+ok   Table 3: every printed digit   44 entries
+ok   Table 4: every proved digit   0.7037903522088950222433196...; -0.29094222561874260839...; 0.98297267419537559506...; 0.98686340569523835578...; 0.70237398261984187831...; 0.70356628280856268756...; 0.93604139636389843924...; 1.09861228866810969139...; 0.69314718055994530941...
+ok   Table 4: the simple bounds
+ok   (7.5)
+--- 3. periodic points
+ok   differences 4.3e-10, 3.2e-16, 5.5e-25 for the periods up to 6, 8, 10   4.33e-10, 3.17e-16, 5.46e-25
+ok   numbers of points 126, 510, 2046
+--- 4. Figure 11(b)
+ok   the 98 points of each curve   largest deviation 0.0000050 (5 decimals printed)
+ok   N = 80 and N = 112 agree   6.9e-09
+ok   the curves cover the exponents between 0.93627 and 1.09860 and lie between chi_- and log 3   (np.float64(0.93626801955981), np.float64(1.09860749467399))
+--- 5. relations for the volume on the circle
+ok   phi is a diffeomorphism of the circle, and the inverse is computed correctly   0.454
+ok   Proposition 6.7: the mean of e^{-S_n} is 1, S_n(Theta x) = -S_n(x), the integrals of F(Theta x) and of F e^{-S_n} agree; S_n u is odd   3.3e-14
+ok   Proposition 6.13 for 16 functions   largest quotient of the two sides 0.9826
+ok   Theorem 6.11(b): |S_n(Theta y) + S_n(y)| <= V_i and |log |det D Theta| + S_n| <= V_i   quotients 0.419, 0.241
+--- 6. constants
+ok   24/(1 - lambda)^2 > 164 for lambda > 1/phi, and (phi^4 + phi^2)^{1/2} = 3.07...   (164.4984471899924, 3.0776835371752536)
+
+ALL CHECKS PASS
