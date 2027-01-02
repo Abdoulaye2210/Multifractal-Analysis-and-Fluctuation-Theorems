@@ -19,7 +19,9 @@ The paper with its programs, data, tables and figures
 
 Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen University, Columbia, SC 29204, USA, athiam@allenuniversity.edu
 
-<p align="center"><img src="figures/cookie_cutter.png" width="860" alt="An expanding map with two branches and the construction of its Cantor set"></p>
+<p align="center"><img src="figures/cookie_cutter.png" width="900" alt="An expanding map with two branches and the construction of its Cantor set"></p>
+
+**Figure 1.** The horseshoe of Section 7 along the expanding direction. (a) The map T, its fixed points (largest exponent log 3) and its orbit of period 2 (smallest exponent 0.9360...). (b) The intervals of the levels 1 to 8 that shrink to the Cantor set C; the colour shows their mean rate of contraction.
 
 ## Abstract of the paper
 
@@ -39,9 +41,7 @@ is proved by the function `prove_root()` in interval arithmetic (mpmath), with t
 
 ## Figures
 
-<p align="center"><img src="figures/cookie_cutter.png" width="900" alt="An expanding map with two branches and the construction of its Cantor set"></p>
-
-**Figure 1.** The horseshoe of Section 7 along the expanding direction. (a) The map T, its fixed points (largest exponent log 3) and its orbit of period 2 (smallest exponent 0.9360...). (b) The intervals of the levels 1 to 8 that shrink to the Cantor set C; the colour shows their mean rate of contraction.
+*Figure 1 stands at the top of this page.*
 
 <p align="center"><img src="figures/lyapunov_spectrum.png" width="900" alt="Pressure function with its zero, and Lyapunov spectrum"></p>
 
@@ -91,15 +91,15 @@ The pressure function p(τ) and the Lyapunov spectrum of the horseshoe (Table 3 
 | 8 | -7.07556738 | 0.96049370 | 0.60838224 | 0.63340576 |
 | 16 | -14.71479988 | 0.95052115 | 0.49353851 | 0.51922938 |
 
-Enclosures of the pressure in interval arithmetic (`data/interval_enclosures.csv`):
+Enclosures of the pressure in interval arithmetic (`data/interval_enclosures.csv`). The lower and the upper bound of p(t) agree in all digits that are printed here:
 
-| t | lower bound of p(t) | upper bound of p(t) | width |
-|---|---:|---:|---:|
-| 0.7037903522 | 8.7435638015434474259590e-12 | 8.7435638015434474259590e-12 | 7.57e-52 |
-| 0.7037903523 | -8.955370361797278004330e-11 | -8.955370361797278004330e-11 | 7.57e-52 |
-| 0.7037903522088950222433196 | 2.6007273081213023711300e-26 | 2.6007273081213023711300e-26 | 7.57e-52 |
-| 0.7037903522088950222433197 | -7.228999433832453579522e-26 | -7.228999433832453579522e-26 | 7.57e-52 |
-| 1 | -0.290942225618742608397 | -0.290942225618742608397 | 2.29e-51 |
+| t | p(t) | upper bound minus lower bound |
+|:---|---:|---:|
+| 0.7037903522 | 8.7435638015434474259590e-12 | 7.57e-52 |
+| 0.7037903523 | -8.955370361797278004330e-11 | 7.57e-52 |
+| 0.7037903522088950222433196 | 2.6007273081213023711300e-26 | 7.57e-52 |
+| 0.7037903522088950222433197 | -7.228999433832453579522e-26 | 7.57e-52 |
+| 1 | -0.290942225618742608397 | 2.29e-51 |
 
 The fluctuations of the contraction of volume for δ = 0.8 (Sections 6.4 and 6.7):
 
@@ -117,39 +117,41 @@ The fluctuations of the contraction of volume for δ = 0.8 (Sections 6.4 and 6.7
 ## Contents
 
 | File | Contents |
-|---|---|
-| [`paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf`](paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf) | The paper, version of January 2027, 119 pages |
+|:---|:---|
+| **[The paper (PDF)](paper/Thiam_2027_Part_VI_Livsic_Rigidity_Multifractal_Analysis_and_Fluctuation_Theorems.pdf)** | Version of January 2027, 119 pages |
 | [`paper/figures/`](paper/figures/) | The 13 figures and the 4 tables of the paper as pictures |
 | [`paper/programs/`](paper/programs/) | The programs that are named in the paper |
 | [`paper/data/`](paper/data/) | What these programs print, and the coordinates of the curves in the figures of the paper |
-| `horseshoe.py` | Collocation method, equilibrium measures, sub-action, interval arithmetic, periodic points, closed formulas for linear horseshoes |
-| `fluctuation.py` | Operators in the Fourier basis, relative variance, simulated orbits of g and of its inverse |
-| `make_data.py` | Writes the tables of `data/` |
-| `figures.py` | Draws the figures of `figures/` |
-| `plotstyle.py` | Colours and letters of the figures |
-| `check_tables.py` | Compares the numbers printed in the paper with the computed values, and repeats the proof in interval arithmetic |
-| `data/dimension.txt` | The dimension of C with 38 digits (not all of them proved) |
-| `data/interval_enclosures.csv` | Enclosures of p(t) for five values of t |
-| `data/lyapunov_table.csv` | The rows of Table 3 with more digits |
-| `data/pressure.csv` | p(τ) for -1 ≤ τ ≤ 2 |
-| `data/lyapunov_spectrum.csv` | The spectrum for 201 values of τ |
-| `data/collocation_errors.csv` | Errors of the collocation method |
-| `data/periodic_point_errors.csv` | Errors of the dimension found from periodic points |
-| `data/equilibrium_measures.csv` | Masses of the 256 intervals of level 8 for three measures |
-| `data/cylinder_masses.csv` | Masses for the equilibrium state of φ^u, levels 1 to 7 |
-| `data/sub_action.csv` | The functions W₁ and W₂ |
-| `data/bernoulli_spectrum.csv` | Dimension spectrum of the Bernoulli measure (0.7, 0.3) |
-| `data/four_branches.csv` | Dimensions of the level sets, four linear branches |
-| `data/volume_contraction_pressure.csv` | P⁺(s) for -3 ≤ s ≤ 2 |
-| `data/relative_variance.csv` | Mean and relative variance of S_nς_F, n = 1, ..., 16 |
-| `data/entropy_production_histogram.csv` | Histograms of S_nς_F from simulated orbits, n = 4, 8, 16 |
-| `data/printed_and_computed.csv` | The printed numbers beside the computed ones |
+| **Programs** | |
+| [`horseshoe.py`](horseshoe.py) | Collocation method, equilibrium measures, sub-action, interval arithmetic, periodic points, closed formulas for linear horseshoes |
+| [`fluctuation.py`](fluctuation.py) | Operators in the Fourier basis, relative variance, simulated orbits of g and of its inverse |
+| [`make_data.py`](make_data.py) | Writes the tables of `data/` |
+| [`figures.py`](figures.py) | Draws the figures of `figures/` |
+| [`plotstyle.py`](plotstyle.py) | Colours and letters of the figures |
+| [`check_tables.py`](check_tables.py) | Compares the numbers printed in the paper with the computed values, and repeats the proof in interval arithmetic |
+| **Data**, in the folder [`data/`](data/) | |
+| [`dimension.txt`](data/dimension.txt) | The dimension of C with 38 digits (not all of them proved) |
+| [`interval_enclosures.csv`](data/interval_enclosures.csv) | Enclosures of p(t) for five values of t |
+| [`lyapunov_table.csv`](data/lyapunov_table.csv) | The rows of Table 3 with more digits |
+| [`pressure.csv`](data/pressure.csv) | p(τ) for -1 ≤ τ ≤ 2 |
+| [`lyapunov_spectrum.csv`](data/lyapunov_spectrum.csv) | The spectrum for 201 values of τ |
+| [`collocation_errors.csv`](data/collocation_errors.csv) | Errors of the collocation method |
+| [`periodic_point_errors.csv`](data/periodic_point_errors.csv) | Errors of the dimension found from periodic points |
+| [`equilibrium_measures.csv`](data/equilibrium_measures.csv) | Masses of the 256 intervals of level 8 for three measures |
+| [`cylinder_masses.csv`](data/cylinder_masses.csv) | Masses for the equilibrium state of φ^u, levels 1 to 7 |
+| [`sub_action.csv`](data/sub_action.csv) | The functions W₁ and W₂ |
+| [`bernoulli_spectrum.csv`](data/bernoulli_spectrum.csv) | Dimension spectrum of the Bernoulli measure (0.7, 0.3) |
+| [`four_branches.csv`](data/four_branches.csv) | Dimensions of the level sets, four linear branches |
+| [`volume_contraction_pressure.csv`](data/volume_contraction_pressure.csv) | P⁺(s) for -3 ≤ s ≤ 2 |
+| [`relative_variance.csv`](data/relative_variance.csv) | Mean and relative variance of S_nς_F, n = 1, ..., 16 |
+| [`entropy_production_histogram.csv`](data/entropy_production_histogram.csv) | Histograms of S_nς_F from simulated orbits, n = 4, 8, 16 |
+| [`printed_and_computed.csv`](data/printed_and_computed.csv) | The printed numbers beside the computed ones |
 
 ## How to repeat the computations
 
 ```
 pip install -r requirements.txt
-python horseshoe.py           # dimension, proof in interval arithmetic, periodic points (ten seconds)
+python horseshoe.py           # dimension, proof, periodic points (ten seconds)
 python fluctuation.py         # growth rates and relative variance (seven seconds)
 python make_data.py           # writes data/ (a few minutes)
 python figures.py             # draws figures/
@@ -172,9 +174,12 @@ python check_tables.py        # compares with the tables of the paper
 ```bibtex
 @misc{Thiam2026PartVI,
   author = {Abdoulaye Thiam},
-  title  = {Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A Diffeomorphisms},
+  title  = {Livšic Rigidity, Dimension and Multifractal Analysis, Conditional Measures, and
+            Fluctuation Theorems with the Gallavotti-Cohen Symmetry for Axiom A
+            Diffeomorphisms},
   year   = {2026},
-  note   = {Part VI of a six-part series on the thermodynamic formalism of hyperbolic dynamical systems. Preprint, version of January 2027},
+  note   = {Part VI of a six-part series on the thermodynamic formalism of hyperbolic
+            dynamical systems. Preprint, version of January 2027},
   doi    = {10.48550/arXiv.2604.18931},
   eprint = {2604.18931},
   archivePrefix = {arXiv}
