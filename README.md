@@ -21,7 +21,7 @@ Author: Abdoulaye Thiam, School of Mathematics and Natural Sciences, Allen Unive
 
 <p align="center"><img src="figures/cookie_cutter.png" width="900" alt="An expanding map with two branches and the construction of its Cantor set"></p>
 
-**Figure 1.** The horseshoe of Section 7 along the expanding direction. (a) The map $`T`$, its fixed points (largest exponent $`\log 3`$) and its orbit of period 2 (smallest exponent $`0.9360\dots`$). (b) The intervals of the levels 1 to 8 that shrink to the Cantor set $`C`$; the colour shows their mean rate of contraction.
+**Figure 1.** The horseshoe of Section 7 along the expanding direction. (a) The map $`T`$, its fixed points (largest exponent $`\log\,3`$) and its orbit of period 2 (smallest exponent $`0.9360\dots`$). (b) The intervals of the levels 1 to 8 that shrink to the Cantor set $`C`$; the colour shows their mean rate of contraction.
 
 ## Abstract of the paper
 
@@ -34,12 +34,12 @@ The last Part of the series treats the theorem of Livšic, the dimension theory 
 **A horseshoe with nonlinear expansion** (`horseshoe.py`). The expanding direction is the map $`T`$ with the inverse branches $`x/3 + x^{2}/12`$ and $`(2 + x)/3`$; its invariant Cantor set $`C`$ has the dimension $`t_{u}`$, the root of Bowen's equation $`p(t) = 0`$. The programs find the pressure $`p`$ by collocation at Chebyshev points, the Lyapunov spectrum, the equilibrium measures, and a sub-action. The enclosure
 
 ```math
-0.7037903522088950222433196 < \dim C < 0.7037903522088950222433197
+0.7037903522088950222433196 < \dim\,C < 0.7037903522088950222433197
 ```
 
 is proved by the function `prove_root()` in interval arithmetic (mpmath), with the method of Appendix E of the paper. The periodic points of $`T`$ give the same number in a different way.
 
-**The fluctuation theorem of Gallavotti and Cohen** (`fluctuation.py`). For the map $`g(x_{1}, x_{2}) = (2x_{1} + x_{2} + \delta \sin(2\pi x_{1})/(2\pi), x_{1} + x_{2})`$ of the torus with $`\delta = 0.8`$, the map $`F = g \times g^{-1}`$ is reversible. The growth rates of $`\exp(s S_{n}\varsigma)`$, where $`\varsigma = -\log\lvert\det Dg\rvert`$ is the contraction of volume, are the eigenvalues of operators in the Fourier basis; the fluctuation relation is also tested with simulated orbits.
+**The fluctuation theorem of Gallavotti and Cohen** (`fluctuation.py`). For the map $`g(x_{1}, x_{2}) = (2x_{1} + x_{2} + \delta\,\sin(2\pi x_{1})/(2\pi), x_{1} + x_{2})`$ of the torus with $`\delta = 0.8`$, the map $`F = g \times g^{-1}`$ is reversible. The growth rates of $`\exp(s S_{n}\varsigma)`$, where $`\varsigma = -\log\lvert\mathrm{det}\,Dg\rvert`$ is the contraction of volume, are the eigenvalues of operators in the Fourier basis; the fluctuation relation is also tested with simulated orbits.
 
 ## Figures
 
@@ -47,7 +47,7 @@ is proved by the function `prove_root()` in interval arithmetic (mpmath), with t
 
 <p align="center"><img src="figures/lyapunov_spectrum.png" width="900" alt="Pressure function with its zero, and Lyapunov spectrum"></p>
 
-**Figure 2.** (a) The pressure $`p(\tau)`$ of $`-\tau\log T'`$. Its value at 0 is the entropy $`\log 2`$, its zero 0.70379 is the dimension of $`C`$. (b) The dimension $`D(a)`$ of the set of points with the Lyapunov exponent $`a`$, and the largest entropy $`h(a)`$ of an invariant measure with this exponent. The points are the rows of Table 3 of the paper.
+**Figure 2.** (a) The pressure $`p(\tau)`$ of $`-\tau\,\log\,T'`$. Its value at 0 is the entropy $`\log\,2`$, its zero 0.70379 is the dimension of $`C`$. (b) The dimension $`D(a)`$ of the set of points with the Lyapunov exponent $`a`$, and the largest entropy $`h(a)`$ of an invariant measure with this exponent. The points are the rows of Table 3 of the paper.
 
 <p align="center"><img src="figures/convergence.png" width="900" alt="Errors of the collocation method and of the periodic point method"></p>
 
@@ -59,11 +59,11 @@ is proved by the function `prove_root()` in interval arithmetic (mpmath), with t
 
 <p align="center"><img src="figures/sub_action.png" width="900" alt="Auxiliary functions of the proof that the orbit of period 2 has the smallest exponent"></p>
 
-**Figure 5.** The sub-action of Proposition 7.2. (a) The functions $`W_{1}`$ and $`W_{2}`$ and their minimum $`V`$ on the two intervals of level 1. (b) The function $`\log T'`$ is never smaller than $`\chi_{-} + V\circ T - V`$, with equality exactly on the two middle intervals; hence the orbit of period 2 has the smallest Lyapunov exponent.
+**Figure 5.** The sub-action of Proposition 7.2. (a) The functions $`W_{1}`$ and $`W_{2}`$ and their minimum $`V`$ on the two intervals of level 1. (b) The function $`\log\,T'`$ is never smaller than $`\chi_{-} + V\circ T - V`$, with equality exactly on the two middle intervals; hence the orbit of period 2 has the smallest Lyapunov exponent.
 
 <p align="center"><img src="figures/multifractal_spectra.png" width="900" alt="Masses and dimension spectrum of a Bernoulli measure, and dimensions of level sets"></p>
 
-**Figure 6.** Linear horseshoes, where all functions have closed formulas. (a), (b) The masses of the Bernoulli measure (0.7, 0.3) on the intervals of level 9 of the Cantor set of Cantor, and its dimension spectrum with the upper bound of Corollary 5.7. (c), (d) For a horseshoe with four branches: the functions $`T_{a}(q)`$, and the dimension $`D(a) = \min T_{a}`$ of the set of points where the averages tend to $`a`$.
+**Figure 6.** Linear horseshoes, where all functions have closed formulas. (a), (b) The masses of the Bernoulli measure (0.7, 0.3) on the intervals of level 9 of the Cantor set of Cantor, and its dimension spectrum with the upper bound of Corollary 5.7. (c), (d) For a horseshoe with four branches: the functions $`T_{a}(q)`$, and the dimension $`D(a) = \min\,T_{a}`$ of the set of points where the averages tend to $`a`$.
 
 <p align="center"><img src="figures/fluctuation_theorem.png" width="900" alt="Symmetric growth rate of the contraction of volume and the two rate functions"></p>
 
