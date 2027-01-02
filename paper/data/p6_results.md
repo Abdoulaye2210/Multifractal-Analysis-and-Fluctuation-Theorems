@@ -6,11 +6,11 @@
 | Sec. 7.2 | for the linear Cantor set the collocation gives log 2 - t log 3 |  | 40 digits | OK |
 | Sec. 7.1 and Table 2 | t_0 = log2/log3 | 0.6309... | 0.630929753571457 | OK |
 | Table 2 | k = 0: t_k | 0.630929753571 | 0.630929753571457 | OK |
-| Table 2 | k = 0: p(t_k) | 7.16\cdot10^{-2} | 0.0716338118175601 | OK |
+| Table 2 | k = 0: p(t_k) | 7.16 · 10<sup>−2</sup> | 0.0716338118175601 | OK |
 | Table 2 | k = 1: t_k | 0.703776223173 | 0.703776223172596 | OK |
-| Table 2 | k = 1: p(t_k) | 1.39\cdot10^{-5} | 1.38884571128537e-5 | OK |
+| Table 2 | k = 1: p(t_k) | 1.39 · 10<sup>−5</sup> | 1.38884571128537e-5 | OK |
 | Table 2 | k = 2: t_k | 0.703790352208 | 0.703790352208368 | OK |
-| Table 2 | k = 2: p(t_k) | 5.2\cdot10^{-13} | 5.18004690027777e-13 | OK |
+| Table 2 | k = 2: p(t_k) | 5.2 · 10<sup>−13</sup> | 5.18004690027777e-13 | OK |
 | Table 2 | k = 3: t_k | 0.703790352209 | 0.703790352208895 | OK |
 | Table 2 | k = 3: /p(t_3)/ < 10^{-14} |  | p(t_3) = 7.21e-28 | OK |
 | Sec. 7.3, (7.4) | t_u | 0.70379035220889... | 0.703790352208895 | OK |
@@ -78,8 +78,8 @@
 | Sec. 7.3 | p(0.7037903522) lies in (8.66e-12, 8.82e-12) (validated) |  | interval [8.7435638e-12, 8.7435638e-12], sup|e| = 4.0e-54, min h = 0.7956 | OK |
 | Sec. 7.3 | p(0.7037903523) lies in (-8.97e-11, -8.94e-11) (validated) |  | interval [-8.9553704e-11, -8.9553704e-11] | OK |
 | Sec. 7.3 and Introduction | 0.7037903522 < t_u < 0.7037903523 (validated, rounding errors enclosed) |  | p is decreasing | OK |
-| Sec. 7.3 | p(0.7037903522), validated enclosure | 8.7435\ldots\cdot10^{-12} | 8.74356380154345e-12 | OK |
-| Sec. 7.3 | p(0.7037903523), validated enclosure | -8.9553\ldots\cdot10^{-11} | -8.95537036179728e-11 | OK |
+| Sec. 7.3 | p(0.7037903522), validated enclosure | 8.7435... · 10<sup>−12</sup> | 8.74356380154345e-12 | OK |
+| Sec. 7.3 | p(0.7037903523), validated enclosure | -8.9553... · 10<sup>−11</sup> | -8.95537036179728e-11 | OK |
 | Sec. 7.3, (7.4) | the fourteen printed decimals of t_u are correct: p(0.70379035220889) > 0 > p(0.70379035220890) (validated) |  | [4.93673e-15, 4.93673e-15] and [-4.893e-15, -4.893e-15] | OK |
 | Sec. 7.3 | P(phi^u) = -0.29094222561874... (validated) |  | [-0.2909422256187426084, -0.2909422256187426084] | OK |
 | Sec. 7.3 (strengthening) | validated 25-digit enclosure 0.7037903522088950222433196 < t_u < 0.7037903522088950222433197 |  | [2.601e-26, 2.601e-26] and [-7.229e-26, -7.229e-26] | OK |
@@ -142,9 +142,9 @@
 | Figure 12 | t = 1, N = 28: /log rho_N(t) - p(t)/ | 7.130e-42 | 7.12953849934341e-42 | OK |
 | Figure 12 | t = 1, N = 32: /log rho_N(t) - p(t)/ | 2.279e-47 | 2.27887648549382e-47 | OK |
 | Figure 12 | t = 1, N = 40: /log rho_N(t) - p(t)/ | 6.560e-60 | 6.56011260676036e-60 | OK |
-| Sec. 7.3 (Figure 12) | t = -4, N = 16: /log rho_16(t) - p(t)/ | 1.9\cdot10^{-14} | 1.88572569331482e-14 | OK |
-| Sec. 7.3 (Figure 12) | t = t_u, N = 16: /log rho_16(t) - p(t)/ | 3.4\cdot10^{-21} | 3.37398940901647e-21 | OK |
-| Sec. 7.3 (Figure 12) | t = 1, N = 16: /log rho_16(t) - p(t)/ | 3.2\cdot10^{-25} | 3.16171744267019e-25 | OK |
+| Sec. 7.3 (Figure 12) | t = -4, N = 16: /log rho_16(t) - p(t)/ | 1.9 · 10<sup>−14</sup> | 1.88572569331482e-14 | OK |
+| Sec. 7.3 (Figure 12) | t = t_u, N = 16: /log rho_16(t) - p(t)/ | 3.4 · 10<sup>−21</sup> | 3.37398940901647e-21 | OK |
+| Sec. 7.3 (Figure 12) | t = 1, N = 16: /log rho_16(t) - p(t)/ | 3.2 · 10<sup>−25</sup> | 3.16171744267019e-25 | OK |
 | Sec. 7.3 (Figure 12) | the differences are smaller for t = 1 than for t = -4 at every N of the figure |  | [12, 12, 12] | OK |
 | Sec. 7.3 (Figure 12) | the reference value of p(1) (N = 72) lies in the validated enclosure of p(1), whose length is about 10^{-53} |  | enclosure length 1.06e-53 | OK |
 
